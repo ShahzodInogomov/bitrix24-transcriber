@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Runtime data
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# State files
+processed_calls.json
+*.db
+*.log
+poller.log
+
+# Reports (contain customer data)
+reports/
+
+# IDE
+.vscode/
+.idea/
